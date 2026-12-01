@@ -1,0 +1,62 @@
+name: Draw keymap
+
+on:
+  push:
+    paths:
+      - "config/**/*.keymap"
+      - "config/**/*.dtsi"
+      - "config/**/*.h"
+      - "keymap_drawer.config.yaml"
+      - ".github/workflows/draw-keymaps.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: draw-keymap-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    permissions:
+      contents: read
+    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@v0.23.0
+    with:
+      keymap_patterns: "config/corne.keymap"
+      config_path: "keymap_drawer.config.yaml"
+      west_config_path: ""
+      output_folder: "keymap-drawer"
+      parse_args: "corne:'-c 12'"
+      fail_on_error: true
+      destination: "artifact"
+      artifact_name: "keymap-drawing"
+
+  publish:
+    needs: draw
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download this run's drawing
+        uses: actions/download-artifact@v4
+        with:
+          name: keymap-drawing
+          path: keymap-drawer
+
+      - name: Commit updated diagram
+        env:
+          TARGET_BRANCH: ${{ github.ref_name }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          git add -- keymap-drawer/corne.svg keymap-drawer/corne.yaml
+          if git diff --cached --quiet; then
+            echo "Diagram is already up to date."
+            exit 0
+          fi
+          git commit -m "docs: regenerate keymap diagram"
+          git push origin "HEAD:refs/heads/$TARGET_BRANCH"

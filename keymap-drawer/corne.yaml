@@ -1,0 +1,281 @@
+layout: {zmk_keyboard: corne}
+layers:
+  base:
+  - - Tab
+    - Q
+    - W
+    - {t: E, h: numpad}
+    - R
+    - T
+    - Y
+    - U
+    - {t: I, h: numpad}
+    - O
+    - P
+    - \
+  - - Esc
+    - A
+    - {t: S, h: Shift}
+    - {t: D, h: Gui}
+    - F
+    - {t: G, h: Alt}
+    - {t: H, h: Alt}
+    - J
+    - K
+    - {t: L, h: Shift}
+    - {t: ;, h: misc}
+    - {t: '''', h: Gui}
+  - - '='
+    - {t: Z, h: Ctrl}
+    - X
+    - C
+    - V
+    - B
+    - N
+    - M
+    - ','
+    - .
+    - {t: /, h: Ctrl}
+    - '-'
+  - - misc
+    - Bksp
+    - Space
+    - Enter
+    - {t: 2x toggle, h: numpad}
+    - {t: Caps Word, s: 2x Lock}
+  colemak:
+  - - Tab
+    - Q
+    - W
+    - {t: F, h: numpad}
+    - P
+    - G
+    - J
+    - L
+    - {t: U, h: numpad}
+    - Y
+    - ;
+    - \
+  - - Esc
+    - A
+    - {t: R, h: Shift}
+    - {t: S, h: Gui}
+    - T
+    - {t: D, h: Alt}
+    - {t: H, h: Alt}
+    - N
+    - E
+    - {t: I, h: Shift}
+    - {t: O, h: misc}
+    - {t: '''', h: Gui}
+  - - '='
+    - {t: Z, h: Ctrl}
+    - X
+    - C
+    - V
+    - B
+    - K
+    - M
+    - ','
+    - .
+    - {t: /, h: Ctrl}
+    - '-'
+  - - misc
+    - Bksp
+    - Space
+    - Enter
+    - {t: 2x toggle, h: numpad}
+    - {t: Caps Word, s: 2x Lock}
+  numpad:
+  - - {t: ▽, type: trans}
+    - '!'
+    - '@'
+    - {t: '{', type: held}
+    - '}'
+    - '|'
+    - +
+    - '7'
+    - '8'
+    - '9'
+    - '*'
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - '#'
+    - $
+    - (
+    - )
+    - '`'
+    - '0'
+    - '4'
+    - '5'
+    - '6'
+    - ','
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - '%'
+    - ^
+    - '['
+    - ']'
+    - '~'
+    - '-'
+    - '1'
+    - '2'
+    - '3'
+    - /
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  misc:
+  - - {t: ▽, type: trans}
+    - {t: BT, h: '0'}
+    - {t: BT, h: '1'}
+    - {t: BT, h: '2'}
+    - {t: BT, h: '3'}
+    - {t: BT, h: '4'}
+    - {t: ▽, type: trans}
+    - Vol +
+    - Vol −
+    - Mute
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {t: colemak, h: toggle}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - USB / BLE
+    - LEFT
+    - DOWN
+    - UP
+    - RIGHT
+    - {type: held}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - BT Clear
+    - {t: ▽, type: trans}
+    - Prev
+    - Play/Pause
+    - Next
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  func:
+  - - {t: ▽, type: trans}
+    - Scroll ↑
+    - {t: ▽, type: trans}
+    - {t: Mouse ↑, type: held}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - F7
+    - F8
+    - F9
+    - F10
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - Scroll ↓
+    - Mouse ←
+    - Mouse ↓
+    - Mouse →
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - F4
+    - F5
+    - F6
+    - {t: F11, type: held}
+    - {t: ▽, type: trans}
+  - - {t: lol, h: toggle}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - R Click
+    - L Click
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - F1
+    - F2
+    - F3
+    - F12
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  lol:
+  - - '='
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - Tab
+    - Q
+    - W
+    - E
+    - R
+    - T
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - Esc
+    - G
+    - S
+    - D
+    - F
+    - B
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - Alt
+    - Ctrl
+    - Space
+    - {t: ▽, type: trans}
+    - {t: lol, h: toggle}
+    - F9
+combos:
+- p: [27, 28]
+  k: '='
+  l: [base]
+- p: [18, 19]
+  k: '&'
+  l: [base]
+- p: [7, 8]
+  k: '-'
+  l: [base]
+- p: [31, 32]
+  k: _
+  l: [base]
+- p: [1, 2]
+  k: Globe
+  l: [base]
+- p: [1, 17]
+  k: P
+  l: [lol]
+  a: top
+  o: 0.6

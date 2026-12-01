@@ -1,0 +1,54 @@
+draw_config:
+  dark_mode: auto
+  append_colon_to_layer_header: false
+  small_pad: 4
+  footer_text: "Tap: center · Hold: bottom · 2x: double-tap · ▽: transparent"
+  svg_extra_style: |
+    text.label { font-size: 18px; stroke: none; }
+    text.footer { font-size: 10px; }
+    rect.held, rect.combo.held { fill: #dbeafe; }
+    @media (prefers-color-scheme: dark) {
+      rect.held, rect.combo.held { fill: #1e3a5f; }
+    }
+
+parse_config:
+  # These are display overrides only, not firmware behavior definitions.
+  raw_binding_map:
+    "&captap": {t: "Caps Word", s: "2x Lock"}
+    # Map the nested tap dance, leaving the outer hold-tap auto-parsed.
+    "&symbols_double_tap_toggle": "2x toggle"
+    "&msc SCRL_UP": "Scroll ↑"
+    "&msc SCRL_DOWN": "Scroll ↓"
+    "&mmv MOVE_UP": "Mouse ↑"
+    "&mmv MOVE_DOWN": "Mouse ↓"
+    "&mmv MOVE_LEFT": "Mouse ←"
+    "&mmv MOVE_RIGHT": "Mouse →"
+    "&mkp LCLK": "L Click"
+    "&mkp RCLK": "R Click"
+    "&out OUT_TOG": "USB / BLE"
+    "&kp ESCAPE": Esc
+    "&kp ESC": Esc
+    "&kp TAB": Tab
+    "&kp BSPC": Bksp
+    "&kp SPACE": Space
+    "&kp RET": Enter
+    "&kp LEFT_SHIFT": Shift
+    "&kp RIGHT_SHIFT": Shift
+    "&kp LEFT_GUI": Gui
+    "&kp RIGHT_GUI": Gui
+    "&kp LEFT_ALT": Alt
+    "&kp LALT": Alt
+    "&kp LCTRL": Ctrl
+    "&kp RCTRL": Ctrl
+    "&kp C_VOLUME_UP": Vol +
+    "&kp C_VOLUME_DOWN": Vol −
+    "&kp K_MUTE": Mute
+    "&kp C_PREVIOUS": Prev
+    "&kp K_PLAY_PAUSE": Play/Pause
+    "&kp C_NEXT": Next
+    "&bt BT_CLR": BT Clear
+    "&kp GLOBE": Globe
+  zmk_combos:
+    combo_lol_n1_t_p:
+      align: top
+      offset: 0.6
