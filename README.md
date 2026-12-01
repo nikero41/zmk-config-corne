@@ -3,13 +3,6 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/grid.svg?title=Stavros+Corne&amp;subtitle=Wireless+split+keyboard+firmware&amp;theme=blue&amp;align=left&amp;mode=dark">
-    <img src="https://shieldcn.dev/header/grid.svg?title=Stavros+Corne&amp;subtitle=Wireless+split+keyboard+firmware&amp;theme=blue&amp;align=left&amp;mode=light" alt="Stavros Corne — wireless split keyboard firmware">
-  </picture>
-</p>
-
-<p align="center">
   <a href="https://github.com/nikero41/zmk-config-corne/actions/workflows/build.yml">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/ci/nikero41/zmk-config-corne.svg?workflow=build.yml&amp;branch=main&amp;variant=secondary&amp;mode=dark">
