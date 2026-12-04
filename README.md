@@ -1,31 +1,21 @@
 <p align="center">
-  <img alt="header" src="https://shieldcn.dev/header/gradient.svg?title=ZMK+Corne+Firmware&amp;subtitle=A+delightful+component+library&amp;logo=qmk&amp;logoColor=cc7533&amp;mode=dark" />
+  <img alt="header" src="https://shieldcn.dev/header/gradient.svg?title=ZMK+Corne+Firmware&amp;subtitle=Personal+ZMK+config+for+a+wireless+Corne&amp;logo=qmk&amp;logoColor=cc7533&amp;mode=dark" />
 </p>
 
 <p align="center">
-    <a href="https://github.com/zmkfirmware/zmk/tree/v0.3">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/ZMK-v0.3-2563eb.svg?variant=outline&amp;mode=dark">
-          <img src="https://shieldcn.dev/badge/ZMK-v0.3-2563eb.svg?variant=secondary&amp;mode=light" alt="ZMK v0.3">
-        </picture>
-    </a>
-</p>
-
-<p align="center">
-    <a href="https://github.com/nikero41/zmk-config-corne/actions"><img alt="CI" src="https://shieldcn.dev/github/nikero41/zmk-config-corne/ci.svg?variant=secondary&amp;theme=stone&amp;split=true&amp;logo=github" /></a>
-    <img alt="Custom badge" src="https://shieldcn.dev/badge/whatever-you%20want-abcde3.svg" />
-</p>
-
-<p align="center">
-    <a href="https://nicekeyboards.com/nice-nano/">
+<a href="https://github.com/nikero41/zmk-config-corne/actions/workflows/build.yml">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Controller-nice%21nano%20v2-2563eb.svg?variant=secondary&amp;mode=dark">
-      <img src="https://shieldcn.dev/badge/Controller-nice%21nano%20v2-2563eb.svg?variant=secondary&amp;mode=light" alt="nice!nano v2 controller">
+        <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/ci/nikero41/zmk-config-corne.svg?variant=outline&amp;size=xs&amp;theme=emerald&amp;logo=github" />
+        <img alt="Firmware build status" src="https://shieldcn.dev/github/ci/nikero41/zmk-config-corne.svg?variant=outline&amp;size=xs&amp;theme=emerald&amp;mode=light&amp;logo=github" />
     </picture>
-    </a>
-</p>
+</a>
 
-Personal ZMK config for a wireless Corne
+<a href="https://zmk.dev/">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/ZMK-v0.3-64748b.svg?variant=outline&amp;size=xs&amp;theme=blue&amp;logo=qmk" />
+        <img alt="badge" src="https://shieldcn.dev/badge/ZMK-v0.3-64748b.svg?variant=outline&amp;size=xs&amp;theme=blue&amp;mode=light&amp;logo=qmk" />
+    </picture>
+</a>
+</p>
 
 ## Keymap
 
